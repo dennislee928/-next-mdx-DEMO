@@ -26,7 +26,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "brace-expansion": "^2.1.7",
     "js-yaml": "^4.3.2",
     "postcss": "^8.5.23",
